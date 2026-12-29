@@ -1,5 +1,8 @@
 # LXEolLens · 文件换行符体检
 
+**0.1.1**  在离线网页按 **Alt + /**，输入按钮或输入框名称，按回车即可定位。不会自动执行操作。按 Esc 返回。 支持系统的减少动画设置。
+
+
 [下载独立程序](https://github.com/xytlx/LXEolLens/releases/latest/download/LXEolLens.html) · [English](README.md)
 
 下载 **LXEolLens.html**，双击即可离线运行。如果默认用编辑器打开，请右键选择“打开方式”，使用 Edge 或 Chrome。无需安装或启动服务器。**LXEolLens-Source.zip** 是可选源码包，**SHA256SUMS.txt** 用于核对两个下载文件。

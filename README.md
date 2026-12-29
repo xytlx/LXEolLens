@@ -1,12 +1,15 @@
 # LXEolLens
 
+**0.1.1**  In the offline page, press **Alt + /** to find a button or field. Enter moves focus without activating it. Esc returns to your work. Keyboard focus is easier to see and the page respects reduced motion.
+
+
 Inspect line endings across local text files and download normalized copies.
 
 [**Download LXEolLens.html**](https://github.com/xytlx/LXEolLens/releases/latest/download/LXEolLens.html) · [All downloads](https://github.com/xytlx/LXEolLens/releases/latest) · [Chinese guide](README.zh-CN.md)
 
 ![English workspace with the built-in example](docs/preview.png)
 
-## Open version 0.1.0
+## Open version 0.1.1
 
 Save **LXEolLens.html** and double-click it to open in a desktop browser. If a text editor opens, choose **Open with** and select Edge or Chrome. The page works offline with no installer or server. The optional **LXEolLens-Source.zip** contains the same page, license, documentation and tests. **SHA256SUMS.txt** lists both file digests.
 
